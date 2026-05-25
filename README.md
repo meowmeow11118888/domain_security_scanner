@@ -36,7 +36,7 @@ python3 --version
 
 ### 1. Clone the Project
 ```bash
-git clone https://github.com/yourusername/domain-security-scanner.git
+git clone https://github.com/meowmeow11118888/domain-security-scanner.git
 cd domain-security-scanner
 ```
 

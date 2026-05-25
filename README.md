@@ -61,7 +61,7 @@ python domain_security_scanner.py --help
 
 **Read domains from file:**
 ```bash
-python domain_security_scanner.py -f domains.txt
+python domain_security_scanner.py -f domain.txt
 ```
 
 `domains.txt` format (one domain per line):
